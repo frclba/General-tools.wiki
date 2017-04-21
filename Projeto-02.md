@@ -14,9 +14,6 @@
   * Complilador: gcc
   * Interface Gráfica: Gnome
 
-* #### Telas:
-  * Tela de Input dos dados:
-
 * #### Instruções de Instalação e Execução:
   * Para compilar o projeto:
    `make`
@@ -25,7 +22,10 @@
   * Para limpar os arquivos Binario e Objects (.o)
    `make clean && make remove`
 
+* #### Telas:
+  * Tela de Input dos dados:
 
+  * Tela de output das mensagens:
 
 * #### Limitações conhecidas:
   * O programa apresenta 4 casas decimais para mensagens do usuário
